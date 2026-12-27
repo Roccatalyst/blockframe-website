@@ -1,0 +1,16 @@
+header nav{max-width:1120px;margin:auto;gap:18px}
+header nav a:not(.brand){font-weight:650;text-decoration:none}
+header nav a:not(.brand):hover{text-decoration:underline}
+.tiers .tier{display:flex;flex-direction:column;align-items:flex-start}
+.tiers .tier .button{margin-top:auto}
+[hidden]{display:none!important}
+/* Block-inspired details keep the established purple and green palette. */
+header{border-bottom:1px solid #60408a;background:#180d2c}
+header nav .brand img{border-radius:9px;box-shadow:0 0 14px #71ec9638}
+header nav a:not(.brand){color:#d9c6ff;padding:7px 9px;border-radius:7px}
+header nav a:not(.brand):hover,header nav a[aria-current=page]{background:#35204f;color:#aaffbf;text-decoration:none}
+.hero{border:1px solid #8a60bb!important;box-shadow:0 10px 36px #08051080,0 0 22px #9058ff24!important}
+.hero:after{content:"";position:absolute;right:20px;top:20px;width:38px;height:38px;border:3px solid #71ec9699;border-radius:5px;transform:rotate(12deg);box-shadow:-20px 25px 0 -6px #a87aff80;pointer-events:none;z-index:-1}
+.banner{border-color:#7851a5;box-shadow:0 0 24px #8653d51c}
+.tiers .tier,.panel{border-color:#573b77}
+.tabs button[aria-pressed=true]{border-color:#71ec96;box-shadow:0 0 12px #71ec9633}

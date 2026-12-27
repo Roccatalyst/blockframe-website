@@ -1,0 +1,15 @@
+'use strict';
+const byId=id=>document.getElementById(id),checks=[...document.querySelectorAll('.complete')],notes=['pose-note','shot-note','review-note'];
+const storageKey='blockframe-field-guide-v1';
+function update(){let n=checks.filter(c=>c.checked).length;byId('progress').value=n;byId('progress-text').textContent=n+' of 4 lessons complete'}
+function data(){return {version:1,complete:checks.map(c=>c.checked),notes:Object.fromEntries(notes.map(id=>[id,byId(id).value])),answer:byId('answer').value}}
+function restore(){try{let d=JSON.parse(localStorage.getItem(storageKey)||'null');if(!d||d.version!==1)return;checks.forEach((c,i)=>c.checked=d.complete?.[i]===true);notes.forEach(id=>byId(id).value=typeof d.notes?.[id]==='string'?d.notes[id]:'');if(['','tags','edit','cause'].includes(d.answer))byId('answer').value=d.answer;update()}catch(e){}}
+checks.forEach(c=>c.onchange=update);restore();update();
+byId('save').onclick=()=>{try{localStorage.setItem(storageKey,JSON.stringify(data()));byId('save-status').textContent='Progress saved on this device.'}catch(e){byId('save-status').textContent='Local storage unavailable. Download your notes instead.'}};
+byId('clear').onclick=()=>{try{localStorage.removeItem(storageKey)}catch(e){}checks.forEach(c=>c.checked=false);notes.forEach(id=>byId(id).value='');byId('answer').value='';byId('answer-status').textContent='';update();byId('save-status').textContent='Notes and saved progress cleared.'};
+byId('check-answer').onclick=()=>{let a=byId('answer').value;byId('answer-status').textContent=a==='edit'?'Good choice. Compare the same time range on a similar video after testing the edit.':a?'Try an edit that addresses the scene. A dip alone cannot prove why viewers left.':'Choose an answer first.'};
+byId('export').onclick=()=>{let d=data(),body='BlockFrame production handoff\n\nCompleted lessons: '+d.complete.filter(Boolean).length+'/4\n\n'+['Pose and timing','Shot continuity','Retention experiment'].map((n,i)=>n+'\n'+d.notes[notes[i]]).join('\n\n');let u=URL.createObjectURL(new Blob([body],{type:'text/plain'})),a=document.createElement('a');a.href=u;a.download='blockframe-field-notes.txt';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
+let motionFrame=0;byId('motion-play').onclick=()=>{cancelAnimationFrame(motionFrame);let duration=Number(byId('duration').value);if(!Number.isFinite(duration)||duration<.5||duration>5){byId('motion-status').textContent='Enter a duration between 0.5 and 5 seconds.';return}
+let track=document.querySelector('.motion-track'),m=byId('mover'),distance=Math.max(0,track.clientWidth-m.offsetWidth-16),curve=byId('ease').value,start=performance.now();
+function tick(now){let t=Math.min(1,Math.max(0,(now-start)/(duration*1000))),v=curve==='smooth'?t*t*(3-2*t):curve==='out'?1-(1-t)**3:t;m.style.transform='translateX('+distance*v+'px)';if(t<1)motionFrame=requestAnimationFrame(tick);else byId('motion-status').textContent='Motion preview complete.'}
+byId('motion-status').textContent='Playing motion.';motionFrame=requestAnimationFrame(tick)};

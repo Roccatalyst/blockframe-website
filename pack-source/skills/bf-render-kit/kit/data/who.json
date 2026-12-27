@@ -1,0 +1,233 @@
+{
+ "Max": {
+  "size": 0.92,
+  "idle": 0.4,
+  "sole": [
+   [
+    216,
+    216,
+    216
+   ],
+   [
+    156,
+    156,
+    156
+   ],
+   0
+  ],
+  "look": "older kid, default narrator: teal jacket, jeans, short black hair",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "Pip": {
+  "size": 0.74,
+  "idle": 1.53,
+  "sole": [
+   [
+    202,
+    82,
+    58
+   ],
+   [
+    142,
+    22,
+    20
+   ],
+   1
+  ],
+  "look": "small sibling: yellow sweater with red heart, purple joggers, copper bob with teal bow",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "Nora": {
+  "size": 0.98,
+  "idle": 2.66,
+  "sole": [
+   [
+    90,
+    130,
+    160
+   ],
+   [
+    30,
+    70,
+    100
+   ],
+   1
+  ],
+  "look": "grown-up: coral cardigan, long dark hair",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "Gus": {
+  "size": 1.04,
+  "idle": 3.79,
+  "sole": [
+   [
+    74,
+    42,
+    40
+   ],
+   [
+    20,
+    20,
+    20
+   ],
+   0
+  ],
+  "look": "grown-up: green puffer, grey moustache",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ],
+  "mouth": 25
+ },
+ "Ada": {
+  "size": 0.78,
+  "idle": 4.92,
+  "sole": [
+   [
+    216,
+    216,
+    216
+   ],
+   [
+    156,
+    156,
+    156
+   ],
+   0
+  ],
+  "look": "kid: purple hoodie, pink skirt, afro, yellow glasses",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "Otto": {
+  "size": 0.95,
+  "idle": 6.05,
+  "sole": [
+   [
+    40,
+    40,
+    40
+   ],
+   [
+    20,
+    20,
+    20
+   ],
+   0
+  ],
+  "look": "old person: red coat, white curls, dark glasses",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "N1": {
+  "size": 0.9,
+  "idle": 1.18,
+  "sole": [
+   [
+    216,
+    216,
+    216
+   ],
+   [
+    156,
+    156,
+    156
+   ],
+   0
+  ],
+  "look": "neighbour: blue hoodie, blond pony tail",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "N2": {
+  "size": 1.0,
+  "idle": 2.31,
+  "sole": [
+   [
+    50,
+    40,
+    40
+   ],
+   [
+    20,
+    20,
+    20
+   ],
+   0
+  ],
+  "look": "neighbour: ochre jacket",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "N3": {
+  "size": 0.96,
+  "idle": 3.44,
+  "sole": [
+   [
+    216,
+    216,
+    216
+   ],
+   [
+    156,
+    156,
+    156
+   ],
+   0
+  ],
+  "look": "neighbour: pink puffer, white beanie",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ },
+ "N4": {
+  "size": 0.88,
+  "idle": 4.57,
+  "sole": [
+   [
+    216,
+    216,
+    216
+   ],
+   [
+    156,
+    156,
+    156
+   ],
+   0
+  ],
+  "look": "neighbour: green sweater, spiky hair",
+  "voice": null,
+  "change": [
+   1.0,
+   1.1
+  ]
+ }
+}

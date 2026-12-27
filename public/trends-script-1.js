@@ -1,0 +1,1 @@
+const kw=document.getElementById('keyword');function update(){let q=kw.value.trim();document.getElementById('yt-search').href='https://www.youtube.com/results?search_query='+encodeURIComponent(q);document.getElementById('gt-search').href='https://trends.google.com/trends/explore?gprop=youtube&q='+encodeURIComponent(q)}kw.addEventListener('input',update);update()

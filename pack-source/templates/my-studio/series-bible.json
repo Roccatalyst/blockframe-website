@@ -1,0 +1,11 @@
+{
+  "series": "",
+  "opening_words": "In this town,",
+  "world": "",
+  "look": {"light": "", "colours": "", "captions": ""},
+  "people": [
+    {"name": "", "role": "narrator", "looks": "", "colour": "", "temper": "", "voice_service": "", "voice_name": "", "pitch": 1.0, "speed": 1.0}
+  ],
+  "never": ["cruelty", "real people", "other creators' characters"],
+  "running_jokes": []
+}

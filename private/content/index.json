@@ -1,0 +1,457 @@
+{
+ "version": "1.0.0",
+ "release": {
+  "name": "BlockFrame Studio Production Pack",
+  "version": "1.0.0",
+  "released": null,
+  "status": "review",
+  "skills": 13,
+  "modules": 12
+ },
+ "items": [
+  {
+   "id": "start",
+   "title": "Getting started",
+   "group": "start",
+   "summary": "Your first day and your first week.",
+   "free": true,
+   "kind": "page"
+  },
+  {
+   "id": "m01",
+   "title": "1. Set up your studio",
+   "group": "academy",
+   "summary": "Claude ready, the BlockFrame skills installed, and an 11-second test film you made yourself.",
+   "free": true,
+   "kind": "module"
+  },
+  {
+   "id": "m02",
+   "title": "2. Research your competition",
+   "group": "academy",
+   "summary": "5 to 10 reference videos and three patterns you can test.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m03",
+   "title": "3. Turn research into your own skills",
+   "group": "academy",
+   "summary": "A Claude that remembers how you make videos.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m04",
+   "title": "4. Find an idea worth filming",
+   "group": "academy",
+   "summary": "Five ranked ideas and one you chose.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m05",
+   "title": "5. Write a script people finish",
+   "group": "academy",
+   "summary": "A 45 to 60 second script where every answer opens a new question.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m06",
+   "title": "6. Storyboard every shot",
+   "group": "academy",
+   "summary": "A table that anyone, or any AI, could film from.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m07",
+   "title": "7. The Roblox Studio route",
+   "group": "academy",
+   "summary": "A populated place, staged people and vertical footage.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m08",
+   "title": "8. The Blender route",
+   "group": "academy",
+   "summary": "A Studio scene rendered with real light.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m09",
+   "title": "9. Voices and sound",
+   "group": "academy",
+   "summary": "Voices with feeling, on time, over effects that hit on the frame.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m10",
+   "title": "10. Edit and export",
+   "group": "academy",
+   "summary": "One MP4 ready for all three apps.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m11",
+   "title": "11. Seven-pass quality review",
+   "group": "academy",
+   "summary": "An honest score sheet and a short list of fixes.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "m12",
+   "title": "12. Publish, measure, improve",
+   "group": "academy",
+   "summary": "A posted film and one lesson for the next.",
+   "free": false,
+   "kind": "module"
+  },
+  {
+   "id": "case-monster",
+   "title": "Monster Under the Bed",
+   "group": "cases",
+   "summary": "31,526 views on a channel that usually gets about 1,300. Second by second, with facts and guesses kept apart.",
+   "free": false,
+   "kind": "page"
+  },
+  {
+   "id": "skill-blockframe",
+   "title": "blockframe",
+   "group": "skills",
+   "summary": "The BlockFrame Studio master workflow for blocky story Shorts. Use for \"generate five video ideas\", \"create a new video\", \"analyze this competitor video\", \"improve my production quality\", \"review this finished video\", \"update my workflow using these analytics\", or when the user says BlockFrame.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-render-kit",
+   "title": "bf-render-kit",
+   "group": "skills",
+   "summary": "Make a finished vertical story Short entirely in code - blocky people, a furry monster, rooms, a street, free or paid voices, captions and a checked 1080x1920 MP4. No Roblox Studio, Blender or strong PC needed. Use to build, render, change or fix a video on the BlockFrame code route.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-research",
+   "title": "bf-research",
+   "group": "skills",
+   "summary": "Find outlier Shorts in a niche and turn them into general principles. Use to research competitors, collect 5 to 10 reference videos, break down one video, or compare the user's channel with others.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-story",
+   "title": "bf-story",
+   "group": "skills",
+   "summary": "Create and rank original \"one strange rule\" story ideas and write the full script for a 45 to 60 second story Short. Use for video ideas, titles, scripts, or turning a premise into a script.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-hook",
+   "title": "bf-hook",
+   "group": "skills",
+   "summary": "Write, test or fix the first six seconds of a story Short. Use when a hook is weak, viewers swipe early, or frame 1 needs planning.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-retention",
+   "title": "bf-retention",
+   "group": "skills",
+   "summary": "Keep viewers past the first seconds. Use to check a script or cut for sagging middles, curiosity loops, pacing and payoff, before voices are paid for.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-camera",
+   "title": "bf-camera",
+   "group": "skills",
+   "summary": "Turn a script into a shot list and direct the camera for vertical 9:16 video. Use for storyboards, shot sizes, framing, camera moves and cuts.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-animation",
+   "title": "bf-animation",
+   "group": "skills",
+   "summary": "Make blocky characters act - poses, faces, walks, holding things, reactions - without clipping, sliding or frozen people. Use for character animation in any route.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-studio",
+   "title": "bf-studio",
+   "group": "skills",
+   "summary": "Build and film story scenes in Roblox Studio with an AI assistant over Studio's MCP server. Use for maps, avatars, staging, lighting and capture in Studio, or exporting a Studio scene to Blender.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-blender",
+   "title": "bf-blender",
+   "group": "skills",
+   "summary": "Rebuild a Roblox Studio scene in Blender and render it as a vertical film. Use for import, scale, materials, light, camera, render settings and speeding up Blender renders.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-sound",
+   "title": "bf-sound",
+   "group": "skills",
+   "summary": "Voices, emotional delivery, word timing, sound effects, mixing and captions for story Shorts. Use for ElevenLabs or free voices, audio sync, loudness and caption timing.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-review",
+   "title": "bf-review",
+   "group": "skills",
+   "summary": "Seven-pass quality review of a finished or draft story Short with scores, evidence and a revision prompt. Use for \"review this video\", quality control, or before publishing.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "skill-bf-analytics",
+   "title": "bf-analytics",
+   "group": "skills",
+   "summary": "Turn YouTube Shorts, TikTok and Reels numbers into one clear lesson and an improved workflow. Use when the user shares analytics, asks why a video lost viewers, or wants to update their skills from results.",
+   "free": false,
+   "kind": "skill"
+  },
+  {
+   "id": "prompt-commands",
+   "title": "Six commands",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-research",
+   "title": "Research prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-skill-building",
+   "title": "Skill-building prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-ideas",
+   "title": "Idea prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-script",
+   "title": "The complete scriptwriting prompt",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-storyboard",
+   "title": "Storyboard prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-studio-blender",
+   "title": "Studio and Blender prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-sound",
+   "title": "Sound prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-review",
+   "title": "Review prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "prompt-analytics",
+   "title": "Analytics prompts",
+   "group": "prompts",
+   "summary": "Copy, then replace everything in [brackets].",
+   "free": false,
+   "kind": "prompt"
+  },
+  {
+   "id": "check-animation",
+   "title": "Animation checklist",
+   "group": "checklists",
+   "summary": "Tick it off for every film.",
+   "free": false,
+   "kind": "checklist"
+  },
+  {
+   "id": "check-publish",
+   "title": "Publishing checklist",
+   "group": "checklists",
+   "summary": "Tick it off for every film.",
+   "free": false,
+   "kind": "checklist"
+  },
+  {
+   "id": "check-script",
+   "title": "Script checklist",
+   "group": "checklists",
+   "summary": "Tick it off for every film.",
+   "free": false,
+   "kind": "checklist"
+  },
+  {
+   "id": "check-seven-pass-review",
+   "title": "Seven-pass review",
+   "group": "checklists",
+   "summary": "Tick it off for every film.",
+   "free": false,
+   "kind": "checklist"
+  },
+  {
+   "id": "changelog",
+   "title": "Workflow updates",
+   "group": "updates",
+   "summary": "What changed in each version.",
+   "free": false,
+   "kind": "page"
+  },
+  {
+   "id": "rights",
+   "title": "What you may do with this pack",
+   "group": "updates",
+   "summary": "What you may do with the pack, and what to check yourself.",
+   "free": false,
+   "kind": "page"
+  },
+  {
+   "id": "help",
+   "title": "Troubleshooting",
+   "group": "help",
+   "summary": "Problems and their fixes.",
+   "free": false,
+   "kind": "page"
+  }
+ ],
+ "downloads": [
+  {
+   "file": "blockframe-production-pack.zip",
+   "title": "Complete Production Pack",
+   "text": "Guides, case study, 13 skills, prompts, templates and checklists.",
+   "mb": 4.32
+  },
+  {
+   "file": "blockframe.zip",
+   "title": "blockframe",
+   "text": "The BlockFrame Studio master workflow for blocky story Shorts. Use for \"generate five video ideas\", \"create a new video\", \"analyze this competitor video\", \"improve my production quality\", \"review this finished video\", \"update my workflow using these analytics\", or when the user says BlockFrame.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-render-kit.zip",
+   "title": "bf-render-kit",
+   "text": "Make a finished vertical story Short entirely in code - blocky people, a furry monster, rooms, a street, free or paid voices, captions and a checked 1080x1920 MP4. No Roblox Studio, Blender or strong PC needed. Use to build, render, change or fix a video on the BlockFrame code route.",
+   "mb": 3.62
+  },
+  {
+   "file": "bf-research.zip",
+   "title": "bf-research",
+   "text": "Find outlier Shorts in a niche and turn them into general principles. Use to research competitors, collect 5 to 10 reference videos, break down one video, or compare the user's channel with others.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-story.zip",
+   "title": "bf-story",
+   "text": "Create and rank original \"one strange rule\" story ideas and write the full script for a 45 to 60 second story Short. Use for video ideas, titles, scripts, or turning a premise into a script.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-hook.zip",
+   "title": "bf-hook",
+   "text": "Write, test or fix the first six seconds of a story Short. Use when a hook is weak, viewers swipe early, or frame 1 needs planning.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-retention.zip",
+   "title": "bf-retention",
+   "text": "Keep viewers past the first seconds. Use to check a script or cut for sagging middles, curiosity loops, pacing and payoff, before voices are paid for.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-camera.zip",
+   "title": "bf-camera",
+   "text": "Turn a script into a shot list and direct the camera for vertical 9:16 video. Use for storyboards, shot sizes, framing, camera moves and cuts.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-animation.zip",
+   "title": "bf-animation",
+   "text": "Make blocky characters act - poses, faces, walks, holding things, reactions - without clipping, sliding or frozen people. Use for character animation in any route.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-studio.zip",
+   "title": "bf-studio",
+   "text": "Build and film story scenes in Roblox Studio with an AI assistant over Studio's MCP server. Use for maps, avatars, staging, lighting and capture in Studio, or exporting a Studio scene to Blender.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-blender.zip",
+   "title": "bf-blender",
+   "text": "Rebuild a Roblox Studio scene in Blender and render it as a vertical film. Use for import, scale, materials, light, camera, render settings and speeding up Blender renders.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-sound.zip",
+   "title": "bf-sound",
+   "text": "Voices, emotional delivery, word timing, sound effects, mixing and captions for story Shorts. Use for ElevenLabs or free voices, audio sync, loudness and caption timing.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-review.zip",
+   "title": "bf-review",
+   "text": "Seven-pass quality review of a finished or draft story Short with scores, evidence and a revision prompt. Use for \"review this video\", quality control, or before publishing.",
+   "mb": 0.0
+  },
+  {
+   "file": "bf-analytics.zip",
+   "title": "bf-analytics",
+   "text": "Turn YouTube Shorts, TikTok and Reels numbers into one clear lesson and an improved workflow. Use when the user shares analytics, asks why a video lost viewers, or wants to update their skills from results.",
+   "mb": 0.0
+  },
+  {
+   "file": "templates.zip",
+   "title": "Templates",
+   "text": "Research sheets, shot list, series bible, analytics.",
+   "mb": 0.0
+  }
+ ]
+}

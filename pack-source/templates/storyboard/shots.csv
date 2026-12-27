@@ -1,0 +1,7 @@
+id,start,duration,place,people,movement,face,camera_position,camera_move,line,sound,light,props,purpose
+s01,0.0,2.2,Bedroom at night,"Pip, Grumble","Pip looks at us; Grumble jumps closer on each blink",nervous,"front, just above eyes","slow push","In this town, monsters only move when you blink.","blink + thud x3","warm ceiling, cool moon","red rug",rule
+s02,2.2,2.2,Bedroom at night,"Max, Pip, Grumble","Pip rubs her eyes, bubbles rise; Max sees the monster",shock / eyes shut,"front, wide","slide left","And my little sister just got soap in her eyes.","bubble pops","same + warm face light","soap bubbles",danger
+s03,4.4,1.75,Bedroom at night,"Pip, Grumble","A paw comes down behind her",worried,"close, eye height","slow tilt up","Max? Is it still far away?","creak, low growl",same,,danger
+s04,6.15,1.2,Bedroom at night,Max,"Freezes, sweats, lies",nervous,"close","push","Yep. Just don't sneeze.",heartbeat,same,sweat drops,clue
+s05,7.35,1.55,Bedroom at night,"Pip, Grumble","Breath in twice, then sneeze forward",shock then laugh,"front, wide","shake on the sneeze","Ah... ah... choo!","sneeze + thud",same,,turn
+s06,8.9,1.9,Bedroom at night,"Pip, Grumble","It holds out a tissue",awe then happy,"side, wide","slow push","Bless you.","swish, shimmer",brighter,tissue,payoff

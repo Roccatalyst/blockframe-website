@@ -1,0 +1,4 @@
+#ref-player{display:block;width:min(100%,480px);max-height:320px;margin:14px 0;background:#100b20;border-radius:12px}
+#ref-player[hidden]{display:none}#stage{display:block;width:min(100%,280px);height:auto;margin:18px auto;background:#130d23;border:1px solid #76559b;border-radius:14px}
+.scene{border:1px solid #51366e;border-radius:12px;padding:14px;margin:12px 0;background:#160e28}
+.scene h3{margin:0}.scene textarea{min-height:68px}
